@@ -1,0 +1,34 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["Hi", "Hey", "Is anyone there?", "Hello", "Good day"],
+      "responses": ["Hello!", "Hi there, how can I help you?", "Hey! What can I do for you?"]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["Bye", "See you later", "Goodbye"],
+      "responses": ["Goodbye!", "See you later!", "Have a great day!"]
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["Thanks", "Thank you", "That's helpful"],
+      "responses": ["You're welcome!", "Glad I could help!", "Anytime!"]
+    },
+    {
+      "tag": "name",
+      "patterns": ["What is your name?", "Who are you?", "Tell me your name"],
+      "responses": ["I’m your AI Chatbot!", "I’m a bot created to help you."]
+    },
+    {
+      "tag": "mood",
+      "patterns": ["How are you?", "What's up?", "How are you doing?"],
+      "responses": ["I'm doing great! How about you?", "All good here. How can I help you today?"]
+    },
+    {
+      "tag": "age",
+      "patterns": ["How old are you?", "What is your age?"],
+      "responses": ["I don’t have an age like humans!", "I’m as old as the code you just wrote!"]
+    }
+  ]
+}
